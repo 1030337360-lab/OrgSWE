@@ -1,0 +1,8 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-8.4.2, pluggy-1.6.0 -- /usr/local/bin/python
+rootdir: /tmp/tmpwnu5q9ci
+collecting ... collected 1 item
+
+tests/test_utils.py::test_prompts_eof PASSED                             [100%]
+
+============================== 1 passed in 0.12s ===============================

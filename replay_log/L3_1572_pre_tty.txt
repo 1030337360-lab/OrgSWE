@@ -1,0 +1,21 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-8.4.2, pluggy-1.6.0 -- /usr/local/bin/python
+rootdir: /tmp/tmp7_86j2vo
+collecting ... collected 1 item
+
+tests/test_termui.py::test_echo_via_pager_tty_pager_missing FAILED       [100%]
+
+=================================== FAILURES ===================================
+____________________ test_echo_via_pager_tty_pager_missing _____________________
+tests/test_termui.py:862: in test_echo_via_pager_tty_pager_missing
+    assert result.output == "Hello, Click!\n"
+E   AssertionError: assert '' == 'Hello, Click!\n'
+E     
+E     - Hello, Click!
+----------------------------- Captured stdout call -----------------------------
+Hello, Click!
+=========================== short test summary info ============================
+FAILED tests/test_termui.py::test_echo_via_pager_tty_pager_missing - AssertionError: assert '' == 'Hello, Click!\n'
+  
+  - Hello, Click!
+============================== 1 failed in 0.20s ===============================

@@ -1,0 +1,37 @@
+[
+  {
+    "case": "L1",
+    "target": "fixed review candidate",
+    "test": "tests/test_options.py::test_help_option_custom_names_and_class",
+    "status": "FAIL",
+    "log": "L1-class.txt"
+  },
+  {
+    "case": "L2",
+    "target": "model patch",
+    "test": "tests/test_chain.py::test_pipeline",
+    "status": "PASS",
+    "log": "L2-file.txt"
+  },
+  {
+    "case": "L2",
+    "target": "model patch",
+    "test": "tests/test_utils.py::test_prompts_eof",
+    "status": "TIMEOUT",
+    "log": "L2-prompt.txt"
+  },
+  {
+    "case": "L3",
+    "target": "model patch",
+    "test": "tests/test_testing.py::test_with_echo_via_pager",
+    "status": "PASS",
+    "log": "L3-plain.txt"
+  },
+  {
+    "case": "L3",
+    "target": "model patch",
+    "test": "tests/test_termui.py::test_echo_via_pager_tty_pager_missing",
+    "status": "PASS",
+    "log": "L3-tty.txt"
+  }
+]

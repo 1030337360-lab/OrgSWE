@@ -1,0 +1,42 @@
+[
+  {
+    "id": "L1",
+    "stages": {
+      "2563_pre": "9aeb586cbc622c229bbf80ad948e590f596a8d3e",
+      "2563_post": "26aa7bf3189e19a8a63890b1c2cc7eca24312d6f",
+      "2840_pre": "0bf333e1b77b4ae0e85d387531b38930fc657f12",
+      "2840_post": "c9f7d9d8a02f0cf9b24db6210b083e687a5cf020"
+    },
+    "tests": {
+      "class": "tests/test_options.py::test_help_option_custom_names_and_class"
+    }
+  },
+  {
+    "id": "L2",
+    "stages": {
+      "2934_pre": "cfa6f4ad3e0078db43f866246b483544afa33ed3",
+      "2934_post": "262bdf02288daf9a37b9e815b44acafd62b5c6fe",
+      "2940_pre": "36deba8a95a2585de1a2aa4475b7f054f52830ac",
+      "2940_post": "2a0e3ba907927ade6951d5732b775f11b54cb766"
+    },
+    "tests": {
+      "file": "tests/test_chain.py::test_pipeline",
+      "prompt": "tests/test_utils.py::test_prompts_eof"
+    }
+  },
+  {
+    "id": "L3",
+    "stages": {
+      "1572_pre": "c5cced7b3096804567688df645194e3ed3dfa88b",
+      "1572_post": "c69643b60cf971cd5d8e5d3902632807ceab9b8f",
+      "3482_pre": "a5f5aa6d4012d256ccca24638f2642fc371e9f77",
+      "3482_post": "5ee8e3123d8ddece6c47eff9a7a7d4ca478c4f37",
+      "3533_pre": "cd9bdd96a9dcc8e4ecabd45b5c244dbc70034484",
+      "3533_post": "4df304c658666f34a5ca4335ab0da15832f02f9e"
+    },
+    "tests": {
+      "plain": "tests/test_testing.py::test_with_echo_via_pager",
+      "tty": "tests/test_termui.py::test_echo_via_pager_tty_pager_missing"
+    }
+  }
+]

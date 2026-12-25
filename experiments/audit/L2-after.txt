@@ -1,0 +1,11 @@
+exit=1
+..F.                                                                     [100%]
+=================================== FAILURES ===================================
+______________________ test_confirmation_prompt[True---] _______________________
+tests/test_termui.py:471: in test_confirmation_prompt
+    assert result.exception is None
+E   assert Abort() is None
+E    +  where Abort() = <Result Abort()>.exception
+=========================== short test summary info ============================
+FAILED tests/test_termui.py::test_confirmation_prompt[True---] - assert Abort...
+1 failed, 3 passed in 0.06s

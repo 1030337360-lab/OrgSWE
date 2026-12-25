@@ -1,0 +1,7 @@
+
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="shell">
+<｜｜DSML｜｜ parameter name="command" string="true">cd /tmp/task && sed -n 1,60p src/click/termui.py && sed -n 194,260p src/click/termui.py</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

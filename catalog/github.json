@@ -1,0 +1,255 @@
+{
+  "1572": {
+    "url": "https://github.com/pallets/click/pull/1572",
+    "kind": "pr",
+    "title": "Add file-like pager: `click.get_pager_file()`",
+    "author": "craigds",
+    "created_at": "2020-06-02T02:12:53Z",
+    "merged_at": "2026-04-29T23:33:44Z",
+    "base": "c5cced7b3096804567688df645194e3ed3dfa88b",
+    "head": "9cbbf10782d555d6995ef8969276d6a89792bc0c",
+    "sha": "c69643b60cf971cd5d8e5d3902632807ceab9b8f",
+    "reviews": [
+      {
+        "author": "copilot-pull-request-reviewer",
+        "state": "COMMENTED",
+        "submitted_at": "2026-04-29T23:39:17Z",
+        "id": "PRR_kwDOASN_zM76bTYI"
+      }
+    ],
+    "inline": []
+  },
+  "2563": {
+    "url": "https://github.com/pallets/click/pull/2563",
+    "kind": "pr",
+    "title": "Deduplicate `--help` option definition",
+    "author": "kdeldycke",
+    "created_at": "2023-07-11T16:03:29Z",
+    "merged_at": "2024-11-02T14:44:24Z",
+    "base": "9aeb586cbc622c229bbf80ad948e590f596a8d3e",
+    "head": "15644915e482b7c7bd7ee1aa77c9c2dbcd934330",
+    "sha": "26aa7bf3189e19a8a63890b1c2cc7eca24312d6f",
+    "reviews": [],
+    "inline": []
+  },
+  "2787": {
+    "url": "https://github.com/pallets/click/issues/2787",
+    "kind": "issue",
+    "title": "CliRunner and click.prompt doesn't work for testing ",
+    "author": "yves-chevallier",
+    "created_at": "2024-10-11T06:28:33Z",
+    "inline": []
+  },
+  "2832": {
+    "url": "https://github.com/pallets/click/issues/2832",
+    "kind": "issue",
+    "title": "Regression: Help option subclassing no longer works with verion 8.1.8 ",
+    "author": "pombredanne",
+    "created_at": "2024-12-30T11:38:19Z",
+    "inline": []
+  },
+  "2840": {
+    "url": "https://github.com/pallets/click/pull/2840",
+    "kind": "pr",
+    "title": "Move `--help` option defaults from its class to its decorator",
+    "author": "kdeldycke",
+    "created_at": "2025-01-09T20:00:38Z",
+    "merged_at": "2025-03-18T17:59:13Z",
+    "base": "0bf333e1b77b4ae0e85d387531b38930fc657f12",
+    "head": "0b7a9acc63dac907088de7d9238f7f4b2afe02ea",
+    "sha": "c9f7d9d8a02f0cf9b24db6210b083e687a5cf020",
+    "reviews": [
+      {
+        "author": "davidism",
+        "state": "COMMENTED",
+        "submitted_at": "2025-03-17T14:16:02Z",
+        "id": "PRR_kwDOASN_zM6gYLWr"
+      },
+      {
+        "author": "davidism",
+        "state": "COMMENTED",
+        "submitted_at": "2025-03-17T14:17:35Z",
+        "id": "PRR_kwDOASN_zM6gYNCU"
+      }
+    ],
+    "inline": [
+      {
+        "author": "davidism",
+        "path": "src/click/core.py",
+        "created_at": "2025-03-17T14:16:02Z",
+        "url": "https://github.com/pallets/click/pull/2840#discussion_r1998835949",
+        "id": 1998835949
+      },
+      {
+        "author": "davidism",
+        "path": "src/click/core.py",
+        "created_at": "2025-03-17T14:17:35Z",
+        "url": "https://github.com/pallets/click/pull/2840#discussion_r1998839852",
+        "id": 1998839852
+      }
+    ]
+  },
+  "2934": {
+    "url": "https://github.com/pallets/click/pull/2934",
+    "kind": "pr",
+    "title": "Raise an exception on end of input in CliRunner",
+    "author": "kieranyyu",
+    "created_at": "2025-05-20T18:19:43Z",
+    "merged_at": "2025-05-20T23:07:15Z",
+    "base": "cfa6f4ad3e0078db43f866246b483544afa33ed3",
+    "head": "80efdf6c10c51884416d11b3b575f61157af77fa",
+    "sha": "262bdf02288daf9a37b9e815b44acafd62b5c6fe",
+    "reviews": [
+      {
+        "author": "kieranyyu",
+        "state": "COMMENTED",
+        "submitted_at": "2025-05-20T18:22:38Z",
+        "id": "PRR_kwDOASN_zM6qLq2e"
+      },
+      {
+        "author": "kieranyyu",
+        "state": "COMMENTED",
+        "submitted_at": "2025-05-20T20:16:21Z",
+        "id": "PRR_kwDOASN_zM6qMuPP"
+      }
+    ],
+    "inline": [
+      {
+        "author": "kieranyyu",
+        "path": "tests/test_termui.py",
+        "created_at": "2025-05-20T18:22:37Z",
+        "url": "https://github.com/pallets/click/pull/2934#discussion_r2098610277",
+        "id": 2098610277
+      },
+      {
+        "author": "kieranyyu",
+        "path": "src/click/testing.py",
+        "created_at": "2025-05-20T20:16:21Z",
+        "url": "https://github.com/pallets/click/pull/2934#discussion_r2098781108",
+        "id": 2098781108
+      }
+    ]
+  },
+  "2939": {
+    "url": "https://github.com/pallets/click/issues/2939",
+    "kind": "issue",
+    "title": "Click 8.2.1 CliRunner raises SystemExit(1) when using click.File's stdin support",
+    "author": "olasd",
+    "created_at": "2025-05-22T15:00:22Z",
+    "inline": []
+  },
+  "2940": {
+    "url": "https://github.com/pallets/click/pull/2940",
+    "kind": "pr",
+    "title": "testing/CliRunner: Fix regression related to EOF introduced in 262bdf0",
+    "author": "anlambert",
+    "created_at": "2025-05-22T20:43:08Z",
+    "merged_at": "2025-09-13T04:36:16Z",
+    "base": "36deba8a95a2585de1a2aa4475b7f054f52830ac",
+    "head": "e11a1efc3395e998a1521a0dc35672a799e78d30",
+    "sha": "2a0e3ba907927ade6951d5732b775f11b54cb766",
+    "reviews": [
+      {
+        "author": "kieranyyu",
+        "state": "COMMENTED",
+        "submitted_at": "2025-05-24T03:33:26Z",
+        "id": "PRR_kwDOASN_zM6q1JdG"
+      },
+      {
+        "author": "anlambert",
+        "state": "COMMENTED",
+        "submitted_at": "2025-05-24T16:58:19Z",
+        "id": "PRR_kwDOASN_zM6q2ZbA"
+      },
+      {
+        "author": "webknjaz",
+        "state": "COMMENTED",
+        "submitted_at": "2025-09-22T13:18:54Z",
+        "id": "PRR_kwDOASN_zM7B4Nsq"
+      },
+      {
+        "author": "webknjaz",
+        "state": "COMMENTED",
+        "submitted_at": "2025-09-22T13:21:31Z",
+        "id": "PRR_kwDOASN_zM7B4RLG"
+      }
+    ],
+    "inline": [
+      {
+        "author": "kieranyyu",
+        "path": "src/click/testing.py",
+        "created_at": "2025-05-24T03:33:26Z",
+        "url": "https://github.com/pallets/click/pull/2940#discussion_r2105687974",
+        "id": 2105687974
+      },
+      {
+        "author": "anlambert",
+        "path": "src/click/testing.py",
+        "created_at": "2025-05-24T16:58:19Z",
+        "url": "https://github.com/pallets/click/pull/2940#discussion_r2105885151",
+        "id": 2105885151
+      },
+      {
+        "author": "webknjaz",
+        "path": "CHANGES.rst",
+        "created_at": "2025-09-22T13:18:54Z",
+        "url": "https://github.com/pallets/click/pull/2940#discussion_r2368361760",
+        "id": 2368361760
+      },
+      {
+        "author": "webknjaz",
+        "path": "CHANGES.rst",
+        "created_at": "2025-09-22T13:21:31Z",
+        "url": "https://github.com/pallets/click/pull/2940#discussion_r2368372956",
+        "id": 2368372956
+      }
+    ]
+  },
+  "3449": {
+    "url": "https://github.com/pallets/click/issues/3449",
+    "kind": "issue",
+    "title": "\"I/O operation on closed file\" error with CliRunner and echo_via_pager under 8.4",
+    "author": "mschmitzer",
+    "created_at": "2026-05-18T07:18:55Z",
+    "inline": []
+  },
+  "3482": {
+    "url": "https://github.com/pallets/click/pull/3482",
+    "kind": "pr",
+    "title": "fix I/O operation on closed file error with CliRunner and echo_via_pager",
+    "author": "ChrisPappalardo",
+    "created_at": "2026-05-19T19:45:38Z",
+    "merged_at": "2026-05-22T03:40:19Z",
+    "base": "a5f5aa6d4012d256ccca24638f2642fc371e9f77",
+    "head": "becbde5cf416441627f779e8dd34e57738ee1c1f",
+    "sha": "5ee8e3123d8ddece6c47eff9a7a7d4ca478c4f37",
+    "reviews": [
+      {
+        "author": "davidism",
+        "state": "COMMENTED",
+        "submitted_at": "2026-05-21T23:07:03Z",
+        "id": "PRR_kwDOASN_zM8AAAABAsOQQQ"
+      },
+      {
+        "author": "kdeldycke",
+        "state": "COMMENTED",
+        "submitted_at": "2026-05-23T12:30:05Z",
+        "id": "PRR_kwDOASN_zM8AAAABA1Jxog"
+      }
+    ],
+    "inline": []
+  },
+  "3533": {
+    "url": "https://github.com/pallets/click/pull/3533",
+    "kind": "pr",
+    "title": "Do not let the GC close a borrowed `stdout`",
+    "author": "kdeldycke",
+    "created_at": "2026-05-29T13:38:20Z",
+    "merged_at": "2026-06-03T16:04:40Z",
+    "base": "cd9bdd96a9dcc8e4ecabd45b5c244dbc70034484",
+    "head": "051bb0f30b545cf7426deef819811815297c2798",
+    "sha": "4df304c658666f34a5ca4335ab0da15832f02f9e",
+    "reviews": [],
+    "inline": []
+  }
+}

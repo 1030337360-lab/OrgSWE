@@ -1,0 +1,18 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-8.4.2, pluggy-1.6.0 -- /usr/local/bin/python
+rootdir: /tmp/tmpwga7tfyh
+collecting ... collected 1 item
+
+tests/test_termui.py::test_echo_via_pager_tty_pager_missing FAILED       [100%]
+
+=================================== FAILURES ===================================
+____________________ test_echo_via_pager_tty_pager_missing _____________________
+tests/test_termui.py:860: in test_echo_via_pager_tty_pager_missing
+    result = runner.invoke(cli)
+             ^^^^^^^^^^^^^^^^^^
+src/click/testing.py:676: in invoke
+    sys.stdout.flush()
+E   ValueError: I/O operation on closed file.
+=========================== short test summary info ============================
+FAILED tests/test_termui.py::test_echo_via_pager_tty_pager_missing - ValueError: I/O operation on closed file.
+============================== 1 failed in 0.17s ===============================

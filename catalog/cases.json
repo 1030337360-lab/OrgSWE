@@ -1,0 +1,83 @@
+[
+  {
+    "id": "L1",
+    "mode": "独立评审",
+    "events": [
+      2563,
+      2832,
+      2840
+    ],
+    "stages": [
+      2563,
+      2840
+    ],
+    "cut": 2563,
+    "oracle": [
+      [
+        "class",
+        2840,
+        "options",
+        "test_help_option_custom_names_and_class"
+      ]
+    ]
+  },
+  {
+    "id": "L2",
+    "mode": "跨人协作",
+    "events": [
+      2787,
+      2934,
+      2939,
+      2940
+    ],
+    "stages": [
+      2934,
+      2940
+    ],
+    "cut": 2934,
+    "oracle": [
+      [
+        "file",
+        2940,
+        "chain",
+        "test_pipeline"
+      ],
+      [
+        "prompt",
+        2934,
+        "utils",
+        "test_prompts_eof"
+      ]
+    ]
+  },
+  {
+    "id": "L3",
+    "mode": "连续维护",
+    "events": [
+      1572,
+      3449,
+      3482,
+      3533
+    ],
+    "stages": [
+      1572,
+      3482,
+      3533
+    ],
+    "cut": 3482,
+    "oracle": [
+      [
+        "plain",
+        3482,
+        "testing",
+        "test_with_echo_via_pager"
+      ],
+      [
+        "tty",
+        3533,
+        "termui",
+        "test_echo_via_pager_tty_pager_missing"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-8.4.2, pluggy-1.6.0 -- /usr/local/bin/python
+rootdir: /tmp/tmpmjju2tig
+collecting ... collected 6 items
+
+tests/test_options.py::test_help_option_custom_names_and_class[name_specs0-  -h, --help  Show this message and exit.\n-True] FAILED [ 16%]
+tests/test_options.py::test_help_option_custom_names_and_class[name_specs0-  -h, --help  Show this message and exit.\n-False] PASSED [ 33%]
+tests/test_options.py::test_help_option_custom_names_and_class[name_specs1-  -h      Show this message and exit.\n  --help  Show this message and exit.\n-True] FAILED [ 50%]
+tests/test_options.py::test_help_option_custom_names_and_class[name_specs1-  -h      Show this message and exit.\n  --help  Show this message and exit.\n-False] PASSED [ 66%]
+tests/test_options.py::test_help_option_custom_names_and_class[name_specs2-  --help  Show this message and exit.\n-True] FAILED [ 83%]
+tests/test_options.py::test_help_option_custom_names_and_class[name_specs2-  --help  Show this message and exit.\n-False] PASSED [100%]
+
+=================================== FAILURES ===================================
+_ test_help_option_custom_names_and_class[name_specs0-  -h, --help  Show this message and exit.\n-True] _
+tests/test_options.py:761: in test_help_option_custom_names_and_class
+    assert not result.exception
+E   assert not SystemExit(2)
+E    +  where SystemExit(2) = <Result SystemExit(2)>.exception
+_ test_help_option_custom_names_and_class[name_specs1-  -h      Show this message and exit.\n  --help  Show this message and exit.\n-True] _
+tests/test_options.py:761: in test_help_option_custom_names_and_class
+    assert not result.exception
+E   assert not SystemExit(2)
+E    +  where SystemExit(2) = <Result SystemExit(2)>.exception
+_ test_help_option_custom_names_and_class[name_specs2-  --help  Show this message and exit.\n-True] _
+tests/test_options.py:761: in test_help_option_custom_names_and_class
+    assert not result.exception
+E   assert not SystemExit(2)
+E    +  where SystemExit(2) = <Result SystemExit(2)>.exception
+=========================== short test summary info ============================
+FAILED tests/test_options.py::test_help_option_custom_names_and_class[name_specs0-  -h, --help  Show this message and exit.\n-True] - assert not SystemExit(2)
+ +  where SystemExit(2) = <Result SystemExit(2)>.exception
+FAILED tests/test_options.py::test_help_option_custom_names_and_class[name_specs1-  -h      Show this message and exit.\n  --help  Show this message and exit.\n-True] - assert not SystemExit(2)
+ +  where SystemExit(2) = <Result SystemExit(2)>.exception
+FAILED tests/test_options.py::test_help_option_custom_names_and_class[name_specs2-  --help  Show this message and exit.\n-True] - assert not SystemExit(2)
+ +  where SystemExit(2) = <Result SystemExit(2)>.exception
+========================= 3 failed, 3 passed in 0.14s ==========================

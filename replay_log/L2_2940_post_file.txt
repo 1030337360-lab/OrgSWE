@@ -1,0 +1,10 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-8.4.2, pluggy-1.6.0 -- /usr/local/bin/python
+rootdir: /tmp/tmph__a472i
+collecting ... collected 3 items
+
+tests/test_chain.py::test_pipeline[args0-foo\nbar-expect0] PASSED        [ 33%]
+tests/test_chain.py::test_pipeline[args1-foo \n bar-expect1] PASSED      [ 66%]
+tests/test_chain.py::test_pipeline[args2-foo \n bar-expect2] PASSED      [100%]
+
+============================== 3 passed in 0.02s ===============================

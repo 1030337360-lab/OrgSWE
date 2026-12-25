@@ -1,0 +1,53 @@
+--- a/src/click/testing.py
++++ b/src/click/testing.py
+@@ -338,10 +338,34 @@
+             errors="backslashreplace",
+         )
+ 
++        def _read_line() -> str:
++            """Read a line of simulated input.
++
++            ``sys.stdin`` is a ``TextIOWrapper`` around a ``BytesIO`` in the
++            test environment, so ``readline()`` returns ``""`` once the
++            simulated input is exhausted. Real terminals raise ``EOFError``
++            (or return an empty string for ``input()``) in that situation,
++            which Click turns into an ``Abort``. Mirror that behavior here so
++            tests fail fast instead of hanging forever.
++            """
++            line = text_input.readline()
++
++            if not line:
++                raise EOFError
++
++            return line.rstrip("\r\n")
++
+         @_pause_echo(echo_input)  # type: ignore
+         def visible_input(prompt: str | None = None) -> str:
+             sys.stdout.write(prompt or "")
+-            val = text_input.readline().rstrip("\r\n")
++
++            try:
++                val = _read_line()
++            except EOFError:
++                # ``input()`` returns an empty string at EOF, which lets
++                # Click fall back to the default value (or re-prompt).
++                val = ""
++
+             sys.stdout.write(f"{val}\n")
+             sys.stdout.flush()
+             return val
+@@ -350,7 +374,13 @@
+         def hidden_input(prompt: str | None = None) -> str:
+             sys.stdout.write(f"{prompt or ''}\n")
+             sys.stdout.flush()
+-            return text_input.readline().rstrip("\r\n")
++
++            try:
++                return _read_line()
++            except EOFError:
++                # ``getpass`` raises ``EOFError`` at EOF, which Click turns
++                # into an ``Abort`` instead of looping forever.
++                raise
+ 
+         @_pause_echo(echo_input)  # type: ignore
+         def _getchar(echo: bool) -> str:

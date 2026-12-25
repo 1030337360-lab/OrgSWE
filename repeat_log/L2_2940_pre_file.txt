@@ -1,0 +1,33 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-8.4.2, pluggy-1.6.0 -- /usr/local/bin/python
+rootdir: /tmp/tmpkhxajfy_
+collecting ... collected 3 items
+
+tests/test_chain.py::test_pipeline[args0-foo\nbar-expect0] FAILED        [ 33%]
+tests/test_chain.py::test_pipeline[args1-foo \n bar-expect1] FAILED      [ 66%]
+tests/test_chain.py::test_pipeline[args2-foo \n bar-expect2] FAILED      [100%]
+
+=================================== FAILURES ===================================
+____________________ test_pipeline[args0-foo\nbar-expect0] _____________________
+tests/test_chain.py:166: in test_pipeline
+    assert not result.exception
+E   assert not SystemExit(1)
+E    +  where SystemExit(1) = <Result SystemExit(1)>.exception
+___________________ test_pipeline[args1-foo \n bar-expect1] ____________________
+tests/test_chain.py:166: in test_pipeline
+    assert not result.exception
+E   assert not SystemExit(1)
+E    +  where SystemExit(1) = <Result SystemExit(1)>.exception
+___________________ test_pipeline[args2-foo \n bar-expect2] ____________________
+tests/test_chain.py:166: in test_pipeline
+    assert not result.exception
+E   assert not SystemExit(1)
+E    +  where SystemExit(1) = <Result SystemExit(1)>.exception
+=========================== short test summary info ============================
+FAILED tests/test_chain.py::test_pipeline[args0-foo\nbar-expect0] - assert not SystemExit(1)
+ +  where SystemExit(1) = <Result SystemExit(1)>.exception
+FAILED tests/test_chain.py::test_pipeline[args1-foo \n bar-expect1] - assert not SystemExit(1)
+ +  where SystemExit(1) = <Result SystemExit(1)>.exception
+FAILED tests/test_chain.py::test_pipeline[args2-foo \n bar-expect2] - assert not SystemExit(1)
+ +  where SystemExit(1) = <Result SystemExit(1)>.exception
+============================== 3 failed in 0.03s ===============================

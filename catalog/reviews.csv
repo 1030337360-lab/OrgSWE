@@ -1,0 +1,12 @@
+﻿案例,PR,账号,提交时间UTC,事件状态,与PR作者同账号,不晚于合并,公开Review节点ID,PR链接
+L1,2840,davidism,2025-03-17T14:16:02Z,COMMENTED,False,True,PRR_kwDOASN_zM6gYLWr,https://github.com/pallets/click/pull/2840
+L1,2840,davidism,2025-03-17T14:17:35Z,COMMENTED,False,True,PRR_kwDOASN_zM6gYNCU,https://github.com/pallets/click/pull/2840
+L2,2934,kieranyyu,2025-05-20T18:22:38Z,COMMENTED,True,True,PRR_kwDOASN_zM6qLq2e,https://github.com/pallets/click/pull/2934
+L2,2934,kieranyyu,2025-05-20T20:16:21Z,COMMENTED,True,True,PRR_kwDOASN_zM6qMuPP,https://github.com/pallets/click/pull/2934
+L2,2940,kieranyyu,2025-05-24T03:33:26Z,COMMENTED,False,True,PRR_kwDOASN_zM6q1JdG,https://github.com/pallets/click/pull/2940
+L2,2940,anlambert,2025-05-24T16:58:19Z,COMMENTED,True,True,PRR_kwDOASN_zM6q2ZbA,https://github.com/pallets/click/pull/2940
+L2,2940,webknjaz,2025-09-22T13:18:54Z,COMMENTED,False,False,PRR_kwDOASN_zM7B4Nsq,https://github.com/pallets/click/pull/2940
+L2,2940,webknjaz,2025-09-22T13:21:31Z,COMMENTED,False,False,PRR_kwDOASN_zM7B4RLG,https://github.com/pallets/click/pull/2940
+L3,1572,copilot-pull-request-reviewer,2026-04-29T23:39:17Z,COMMENTED,False,False,PRR_kwDOASN_zM76bTYI,https://github.com/pallets/click/pull/1572
+L3,3482,davidism,2026-05-21T23:07:03Z,COMMENTED,False,True,PRR_kwDOASN_zM8AAAABAsOQQQ,https://github.com/pallets/click/pull/3482
+L3,3482,kdeldycke,2026-05-23T12:30:05Z,COMMENTED,False,False,PRR_kwDOASN_zM8AAAABA1Jxog,https://github.com/pallets/click/pull/3482

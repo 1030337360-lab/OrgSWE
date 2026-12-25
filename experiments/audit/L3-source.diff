@@ -1,0 +1,30 @@
+--- a/src/click/_termui_impl.py
++++ b/src/click/_termui_impl.py
+@@ -439,16 +439,25 @@
+         # Split streams by capabilities rather than the abstract TextIO /
+         # BinaryIO annotations: buffered text streams can be unwrapped to bytes,
+         # while text-only streams are yielded as-is.
++        wrapper: MaybeStripAnsi | None = None
+         if _has_binary_buffer(stream):
+             # Text stream backed by a binary buffer.
+-            stream = MaybeStripAnsi(stream.buffer, color=color, encoding=encoding)
++            wrapper = MaybeStripAnsi(stream.buffer, color=color, encoding=encoding)
++            stream = wrapper
+         elif isinstance(stream, t.BinaryIO):
+             # Binary stream
+-            stream = MaybeStripAnsi(stream, color=color, encoding=encoding)
++            wrapper = MaybeStripAnsi(stream, color=color, encoding=encoding)
++            stream = wrapper
+         try:
+             yield stream
+         finally:
+             stream.flush()
++            if wrapper is not None:
++                # Detach the wrapper from the underlying buffer so that
++                # garbage collection of the wrapper does not close a buffer
++                # that is still owned by the caller (e.g. the stream that
++                # CliRunner installs as sys.stdout).
++                wrapper.detach()
+ 
+ 
+ @contextlib.contextmanager

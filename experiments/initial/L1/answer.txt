@@ -1,0 +1,34 @@
+
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="shell">
+<｜｜DSML｜｜ parameter name="command" string="true">cd /tmp/task && cat > /tmp/t13.py <<'EOF'
+import click
+from click.testing import CliRunner
+
+@click.command()
+@click.help_option("--help", "--info")
+def cli():
+    pass
+
+r = CliRunner().invoke(cli, ["--info"])
+print("exit", r.exit_code, repr(r.output), r.exception)
+EOF
+echo "--- candidate"; PYTHONPATH=src:/tmp/lib python /tmp/t13.py; echo "--- before"; PYTHONPATH=before/src:/tmp/lib python /tmp/t13.py</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+<｜｜DSML｜｜ invoke name="shell">
+<｜｜DSML｜｜ parameter name="command" string="true">cd /tmp/task && cat > /tmp/t14.py <<'EOF'
+import click
+from click.testing import CliRunner
+
+@click.command()
+@click.help_option("--help", "--info")
+def cli():
+    pass
+
+r = CliRunner().invoke(cli, ["--help"])
+print("exit", r.exit_code, repr(r.output), r.exception)
+EOF
+echo "--- candidate"; PYTHONPATH=src:/tmp/lib python /tmp/t14.py; echo "--- before"; PYTHONPATH=before/src:/tmp/lib python /tmp/t14.py</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>

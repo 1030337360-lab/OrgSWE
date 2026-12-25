@@ -1,0 +1,26 @@
+
+
+<｜｜DSML｜｜ calls>
+<｜｜DSML｜｜ invoke name="shell">
+<｜｜DSML｜｜ parameter name="command" string="true">cd /tmp/task && cat > /tmp/repro7.py <<'EOF'
+import sys, traceback
+import click
+from click.testing import CliRunner
+
+@click.command()
+def cli():
+    click.echo_via_pager("hello world\n")
+
+runner = CliRunner()
+with runner.isolation() as outstreams:
+    try:
+        cli.main(args=[], prog_name="cli")
+    except BaseException:
+        traceback.print_exc()
+    sys.__stderr__.write(f"after: stdout closed {sys.stdout.closed} buf {sys.stdout.buffer.closed}\n")
+    sys.__stderr__.write(f"outstreams0 closed {outstreams[0].closed}\n")
+    sys.__stderr__.write(f"outstreams0 id {id(outstreams[0])} stdout.buffer id {id(sys.stdout.buffer)}\n")
+EOF
+python /tmp/repro7.py</｜｜DSML｜｜ parameter>
+</｜｜DSML｜｜ invoke>
+</｜｜DSML｜｜ calls>
